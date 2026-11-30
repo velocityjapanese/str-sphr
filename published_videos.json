@@ -220,5 +220,42 @@
       }
     ],
     "timestamp": "2026-11-29T16:50:20.804556+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261130_203443.mp4",
+    "youtube_id": "08WGmSlRnQA",
+    "youtube_url": "https://youtu.be/08WGmSlRnQA",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Sitar & Piano | Valse in the Paper Lanterns - Original Cinematic Sitar",
+    "piece_title": "Valse in the Paper Lanterns",
+    "seed": 1601996389,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Drift"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Dusk"
+      },
+      {
+        "time": "05:40",
+        "title": "III. Tide"
+      },
+      {
+        "time": "07:57",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:55",
+        "title": "V. Ascent"
+      },
+      {
+        "time": "12:53",
+        "title": "VI. Cascade"
+      }
+    ],
+    "timestamp": "2026-11-30T20:50:59.959820+00:00"
   }
 ]
