@@ -257,5 +257,42 @@
       }
     ],
     "timestamp": "2026-11-30T20:50:59.959820+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261202_050424.mp4",
+    "youtube_id": "Cb0QXmhP0W4",
+    "youtube_url": "https://youtu.be/Cb0QXmhP0W4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Sitar & Piano | Pastorale in the Endless Blue - Original Cinematic Sitar",
+    "piece_title": "Pastorale in the Endless Blue",
+    "seed": 1447646463,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Ascent"
+      },
+      {
+        "time": "02:47",
+        "title": "II. Horizon"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Reverie"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Cascade"
+      },
+      {
+        "time": "10:50",
+        "title": "V. Awakening"
+      },
+      {
+        "time": "13:01",
+        "title": "VI. Stillness"
+      }
+    ],
+    "timestamp": "2026-12-02T05:20:06.682514+00:00"
   }
 ]
