@@ -294,5 +294,42 @@
       }
     ],
     "timestamp": "2026-12-02T05:20:06.682514+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261203_093157.mp4",
+    "youtube_id": "7YFD2Pt3za4",
+    "youtube_url": "https://youtu.be/7YFD2Pt3za4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Sitar & Piano | Barcarolle upon the Velvet Rain - Original Cinematic Sitar",
+    "piece_title": "Barcarolle upon the Velvet Rain",
+    "seed": 1932246771,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Snowfall"
+      },
+      {
+        "time": "02:55",
+        "title": "II. Embers"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "07:59",
+        "title": "IV. Drift"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Return"
+      },
+      {
+        "time": "12:54",
+        "title": "VI. Awakening"
+      }
+    ],
+    "timestamp": "2026-12-03T09:47:59.163479+00:00"
   }
 ]
