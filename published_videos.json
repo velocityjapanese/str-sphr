@@ -331,5 +331,42 @@
       }
     ],
     "timestamp": "2026-12-03T09:47:59.163479+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261204_162944.mp4",
+    "youtube_id": "1GapLbzOWic",
+    "youtube_url": "https://youtu.be/1GapLbzOWic",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Sitar & Piano | Elegy upon the Tidal Glass - Original Cinematic Sitar",
+    "piece_title": "Elegy upon the Tidal Glass",
+    "seed": 220292060,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:44",
+        "title": "II. Dusk"
+      },
+      {
+        "time": "05:24",
+        "title": "III. Embers"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Tide"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Snowfall"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Cascade"
+      }
+    ],
+    "timestamp": "2026-12-04T16:39:27.219232+00:00"
   }
 ]
