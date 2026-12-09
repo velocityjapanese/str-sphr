@@ -516,5 +516,42 @@
       }
     ],
     "timestamp": "2026-12-08T20:06:13.675063+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261209_224950.mp4",
+    "youtube_id": "3QPVv6cfZbc",
+    "youtube_url": "https://youtu.be/3QPVv6cfZbc",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Sitar & Piano | Aubade beyond the Tidal Glass - Original Cinematic Sitar",
+    "piece_title": "Aubade beyond the Tidal Glass",
+    "seed": 1000226828,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Awakening"
+      },
+      {
+        "time": "02:50",
+        "title": "II. Radiance"
+      },
+      {
+        "time": "05:35",
+        "title": "III. Horizon"
+      },
+      {
+        "time": "08:06",
+        "title": "IV. Embers"
+      },
+      {
+        "time": "11:01",
+        "title": "V. Snowfall"
+      },
+      {
+        "time": "13:13",
+        "title": "VI. Reverie"
+      }
+    ],
+    "timestamp": "2026-12-09T23:03:04.628787+00:00"
   }
 ]
