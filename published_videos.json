@@ -590,5 +590,42 @@
       }
     ],
     "timestamp": "2026-12-11T01:03:08.703593+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261212_005408.mp4",
+    "youtube_id": "mNFvk4qduYk",
+    "youtube_url": "https://youtu.be/mNFvk4qduYk",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Cinematic Sitar & Piano | Reverie for the Sleeping Stars - Original Acoustic Suite (HD)",
+    "piece_title": "Reverie for the Sleeping Stars",
+    "seed": 1016816869,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Tide"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Reverie"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Dusk"
+      },
+      {
+        "time": "10:49",
+        "title": "V. Snowfall"
+      },
+      {
+        "time": "12:56",
+        "title": "VI. Horizon"
+      }
+    ],
+    "timestamp": "2026-12-12T01:09:52.075835+00:00"
   }
 ]
