@@ -627,5 +627,42 @@
       }
     ],
     "timestamp": "2026-12-12T01:09:52.075835+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261212_232648.mp4",
+    "youtube_id": "9iG5hafIVp8",
+    "youtube_url": "https://youtu.be/9iG5hafIVp8",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Sitar & Piano | Prelude beyond the Quiet Harbor - Original Cinematic Sitar",
+    "piece_title": "Prelude beyond the Quiet Harbor",
+    "seed": 9237615,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Radiance"
+      },
+      {
+        "time": "02:49",
+        "title": "II. Snowfall"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Tide"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Awakening"
+      },
+      {
+        "time": "10:44",
+        "title": "V. Embers"
+      },
+      {
+        "time": "12:44",
+        "title": "VI. Horizon"
+      }
+    ],
+    "timestamp": "2026-12-12T23:42:24.392072+00:00"
   }
 ]
