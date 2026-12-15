@@ -701,5 +701,42 @@
       }
     ],
     "timestamp": "2026-12-13T23:30:00.970356+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261215_040855.mp4",
+    "youtube_id": "bLti_HIR7MI",
+    "youtube_url": "https://youtu.be/bLti_HIR7MI",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Sitar & Piano | Interlude beneath the Quiet Harbor - Original Cinematic Sitar",
+    "piece_title": "Interlude beneath the Quiet Harbor",
+    "seed": 43031109,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Stillness"
+      },
+      {
+        "time": "02:57",
+        "title": "II. Cascade"
+      },
+      {
+        "time": "05:34",
+        "title": "III. Ascent"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Awakening"
+      },
+      {
+        "time": "10:45",
+        "title": "V. Return"
+      },
+      {
+        "time": "12:51",
+        "title": "VI. Tide"
+      }
+    ],
+    "timestamp": "2026-12-15T04:20:23.669435+00:00"
   }
 ]
