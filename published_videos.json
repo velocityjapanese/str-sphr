@@ -775,5 +775,42 @@
       }
     ],
     "timestamp": "2026-12-16T03:30:27.584867+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261216_182842.mp4",
+    "youtube_id": "eoxfaHSnuuI",
+    "youtube_url": "https://youtu.be/eoxfaHSnuuI",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Sitar & Piano | Aubade beyond the First Light - Original Cinematic Sitar",
+    "piece_title": "Aubade beyond the First Light",
+    "seed": 166091361,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Ascent"
+      },
+      {
+        "time": "02:45",
+        "title": "II. Horizon"
+      },
+      {
+        "time": "05:25",
+        "title": "III. Embers"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Drift"
+      },
+      {
+        "time": "10:40",
+        "title": "V. Radiance"
+      },
+      {
+        "time": "12:48",
+        "title": "VI. Tide"
+      }
+    ],
+    "timestamp": "2026-12-16T18:40:40.728435+00:00"
   }
 ]
