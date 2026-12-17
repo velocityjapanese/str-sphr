@@ -812,5 +812,42 @@
       }
     ],
     "timestamp": "2026-12-16T18:40:40.728435+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261217_144137.mp4",
+    "youtube_id": "P_q6euPWybA",
+    "youtube_url": "https://youtu.be/P_q6euPWybA",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Sitar & Piano | Aubade Beyond the Silent Forest - Original Cinematic Sitar",
+    "piece_title": "Aubade beyond the Silent Forest",
+    "seed": 1912383882,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Embers"
+      },
+      {
+        "time": "02:49",
+        "title": "II. Cascade"
+      },
+      {
+        "time": "05:33",
+        "title": "III. Radiance"
+      },
+      {
+        "time": "07:51",
+        "title": "IV. Reverie"
+      },
+      {
+        "time": "10:44",
+        "title": "V. Stillness"
+      },
+      {
+        "time": "12:44",
+        "title": "VI. Drift"
+      }
+    ],
+    "timestamp": "2026-12-17T14:51:31.084539+00:00"
   }
 ]
