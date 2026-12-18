@@ -849,5 +849,42 @@
       }
     ],
     "timestamp": "2026-12-17T14:51:31.084539+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261218_142851.mp4",
+    "youtube_id": "K1MrpKkWOh4",
+    "youtube_url": "https://youtu.be/K1MrpKkWOh4",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Sitar & Piano | Barcarolle for the Paper Lanterns - Original Cinematic Sitar",
+    "piece_title": "Barcarolle for the Paper Lanterns",
+    "seed": 755918109,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Reverie"
+      },
+      {
+        "time": "02:51",
+        "title": "II. Embers"
+      },
+      {
+        "time": "05:38",
+        "title": "III. Stillness"
+      },
+      {
+        "time": "07:58",
+        "title": "IV. Radiance"
+      },
+      {
+        "time": "10:54",
+        "title": "V. Awakening"
+      },
+      {
+        "time": "12:55",
+        "title": "VI. Ascent"
+      }
+    ],
+    "timestamp": "2026-12-18T14:42:01.380421+00:00"
   }
 ]
