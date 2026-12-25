@@ -1071,5 +1071,42 @@
       }
     ],
     "timestamp": "2026-12-24T15:26:25.491709+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261225_151754.mp4",
+    "youtube_id": "gnjcuZWfA0Q",
+    "youtube_url": "https://youtu.be/gnjcuZWfA0Q",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Sitar & Piano | Elegy upon the Drowned Garden - Original Cinematic Sitar",
+    "piece_title": "Elegy upon the Drowned Garden",
+    "seed": 341458760,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Drift"
+      },
+      {
+        "time": "02:53",
+        "title": "II. Embers"
+      },
+      {
+        "time": "05:29",
+        "title": "III. Dusk"
+      },
+      {
+        "time": "07:52",
+        "title": "IV. Radiance"
+      },
+      {
+        "time": "10:49",
+        "title": "V. Horizon"
+      },
+      {
+        "time": "12:56",
+        "title": "VI. Tide"
+      }
+    ],
+    "timestamp": "2026-12-25T15:30:01.002060+00:00"
   }
 ]
