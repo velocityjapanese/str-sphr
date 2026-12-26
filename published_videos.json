@@ -1108,5 +1108,42 @@
       }
     ],
     "timestamp": "2026-12-25T15:30:01.002060+00:00"
+  },
+  {
+    "video_file": "SitarSpheric_15min_20261226_143013.mp4",
+    "youtube_id": "m-fIZ7QyOAY",
+    "youtube_url": "https://youtu.be/m-fIZ7QyOAY",
+    "facebook_id": null,
+    "facebook_url": null,
+    "title": "15 Min Relaxing Acoustic Sitar & Piano | Solace beneath the Fading Light - Original Cinematic Sitar",
+    "piece_title": "Solace beneath the Fading Light",
+    "seed": 1878607151,
+    "chapters": [
+      {
+        "time": "00:00",
+        "title": "I. Cascade"
+      },
+      {
+        "time": "02:56",
+        "title": "II. Tide"
+      },
+      {
+        "time": "05:30",
+        "title": "III. Drift"
+      },
+      {
+        "time": "07:50",
+        "title": "IV. Ascent"
+      },
+      {
+        "time": "10:35",
+        "title": "V. Awakening"
+      },
+      {
+        "time": "12:35",
+        "title": "VI. Return"
+      }
+    ],
+    "timestamp": "2026-12-26T14:43:17.923013+00:00"
   }
 ]
